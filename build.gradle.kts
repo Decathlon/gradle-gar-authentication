@@ -39,7 +39,7 @@ dependencies {
 }
 
 group = "com.decathlon.gradle"
-version = "0.1.1-SNAPSHOT"
+version = "0.1.1-alpha01"
 val releaseVersion = version.toString().endsWith("-SNAPSHOT").not()
 
 java {
