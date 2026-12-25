@@ -35,7 +35,7 @@ internal abstract class TokenService : BuildService<BuildServiceParameters.None>
         ?.takeIf { it.valid && it.expired.not() }
         ?.token
         ?: if (isCI) {
-            throw GradleException("The gcloud cli is not logged, please run \"gcloud auth login\" and follow the instructions. If running on a C.I. you can use \"gcloud auth activate-service-account --key-file=/path/to/service-account.json\"")
+            throw GradleException("The gcloud cli is not logged in, please run \"gcloud auth login\" and follow the instructions. If running on a C.I. you can use \"gcloud auth activate-service-account --key-file=/path/to/service-account.json\"")
         } else {
             providers
                 .of(AuthenticateUser::class.java) {
@@ -54,7 +54,7 @@ internal abstract class TokenService : BuildService<BuildServiceParameters.None>
                     }
                 }
                 .get()
-                .getOrElse { throw GradleException("User logged successfully but failed to fetch authentication data") }
+                .getOrElse { throw GradleException("User logged in successfully but failed to fetch authentication data") }
                 .token
         }
 }

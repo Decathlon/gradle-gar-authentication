@@ -9,7 +9,7 @@ import org.gradle.api.provider.ProviderFactory
 /**
  * [Host] contains methods which exist in [org.gradle.api.initialization.Settings] and
  * [org.gradle.api.Project]. Some methods are common between the 2 types, to simplify the access to
- * theses methods, [Host] implements them and redirect to the right instance of
+ * these methods, [Host] implements them and redirects to the right instance of
  * [org.gradle.api.initialization.Settings] or [org.gradle.api.Project] depending on the current
  * implementation used.
  *
