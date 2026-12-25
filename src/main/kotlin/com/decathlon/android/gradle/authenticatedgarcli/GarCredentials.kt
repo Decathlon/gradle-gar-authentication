@@ -23,5 +23,5 @@ public fun ExtensionAware.garCliCredentials(authenticationSupported: Authenticat
     Host(this)
         .extensions.findByType<AuthenticatedGarCliExtension>()
         ?.garCliCredentials(authenticationSupported)
-        ?: throw GradleException("Cannot fetch credentials for gar-cli, gradle extension is missing. Did you apply the plugin ?")
+        ?: throw GradleException("Cannot fetch credentials for gar-cli, gradle extension is missing. Did you apply the plugin?")
 

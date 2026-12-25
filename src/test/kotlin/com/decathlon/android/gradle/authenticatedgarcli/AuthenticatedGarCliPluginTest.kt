@@ -14,10 +14,10 @@ import kotlin.test.Test
 import kotlin.test.assertFailsWith
 
 /**
- * Theses test were designed to run on the C.I. but you can run them on your local machine. When
+ * These tests were designed to run on the C.I. but you can run them on your local machine. When
  * running on your local machine, follow the instruction sent into the standard output.
  */
-@Ignore("Unable to run theses tests because no service account was configured yet")
+@Ignore("Unable to run these tests because no service account was configured yet")
 internal class AuthenticatedGarCliPluginTest {
 
     private fun test() = with(ProjectBuilder.builder().build()) {

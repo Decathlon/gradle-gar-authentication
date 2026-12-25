@@ -47,7 +47,7 @@ internal abstract class FetchAuthentication : ValueSource<Optional<Data>, Parame
         }
         .let { Json.decodeFromString<JsonObject>(it) }
         .let(::Data)
-        .also { logger.info("Authentification data fetch: $it") }
+        .also { logger.info("Authentication data fetched: $it") }
         .let(Optional<Data>::of)
 
     class Data(val token: String, val valid: Boolean, val expired: Boolean) {

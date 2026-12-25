@@ -50,7 +50,7 @@ internal abstract class LoggedUser : ValueSource<Optional<String>, Parameters> {
         ?.content
         .also {
             if (it != null) logger.info("Logged user: $it")
-            else logger.info("No user logged")
+            else logger.info("No user logged in")
         }
         .let { Optional.ofNullable(it) }
 }
